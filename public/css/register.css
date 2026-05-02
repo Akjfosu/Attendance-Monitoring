@@ -1,0 +1,101 @@
+/* app.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: url('/images/your-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 100px auto;
+    padding: 30px;
+}
+
+form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+input.form-control, select.form-control {
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+label.form-label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 6px;
+    display: block;
+}
+
+button.btn, .btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #7f18d4;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+button.btn:hover, .btn:hover {
+    background-color: #37006e;
+}
+
+.alert {
+    border-radius: 6px;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 60px;
+    height: auto;
+}
+
+.form-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.form-header i {
+    font-size: 28px;
+    margin-right: 10px;
+}
+
+.form-header h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+
